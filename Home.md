@@ -1,24 +1,5 @@
 # World Mapper 桌面版功能详解
 
-按类别整理了桌面版 v0.9.1 的全部功能与操作细节。点击下方目录可快速跳转到对应类别。
-
-## 目录
-
-1. [界面总览与基本操作](#guide-ui)
-2. [文件菜单与地图管理](#guide-file)
-3. [版本适配与渲染模式](#guide-render)
-4. [浏览与视图控制](#guide-view)
-5. [图层：多地图与图片叠加](#guide-layers)
-6. [地图编辑工具](#guide-tools)
-7. [框选、剪贴板与批量编辑](#guide-select)
-8. [搜索、定位与批量操作](#guide-search)
-9. [宝箱与物品管理](#guide-chest)
-10. [世界属性面板](#guide-props)
-11. [图鉴](#guide-codex)
-12. [导出、设置与帮助](#guide-export)
-
-<a id="guide-ui" name="guide-ui"></a>
-
 ## 01 界面总览与基本操作
 
 先认识主窗口的五个区域，以及最常用的打开、查看与撤销操作。
